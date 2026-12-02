@@ -1,0 +1,21 @@
+# Derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.log
+
+# NuGet
+packages/
+*.nupkg
+
+# Eğitilmiş model ve veri seti (yerelde üretilir)
+Model/
+Dataset/
+dataset/
+*.zip
